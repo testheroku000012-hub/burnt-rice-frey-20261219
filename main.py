@@ -8,11 +8,11 @@ smoky steam so the saved grains stay separate, not mushy. Stdlib only.
 import os
 
 STEPS = (
-    "1) Move pot onto a cold wet towel to stop cooking; lift lid, "
-    "never stir. 2) Spoon top rice into a bowl in shallow layers, "
-    "stopping at tan grains, leaving a buffer above scorch. "
-    "3) Cover with damp towel 5 minutes to catch smoky steam, then "
-    "tease grains apart with spoon tip."
+    "1) Pot on cold wet towel, lid on 2 minutes—bottom stops "
+    "scorching, top finishes steaming; never stir. 2) Spoon rice "
+    "into bowl in shallow layers, stopping at tan grains, leaving "
+    "buffer above scorch. 3) Cover with damp towel 5 minutes to "
+    "catch smoky steam, fluff with spoon tip."
 )
 
 
